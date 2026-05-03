@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title> Portfólio Dean</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #0a0a0a;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px 50px;
+      position: fixed;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(10px);
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #00FFFF;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00FFFF;
+    }
+
+    section {
+      padding: 100px 50px;
+      min-height: 100vh;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+    }
+
+    /* 🔥 NOME DESTACADO COM CONTRASTE */
+    .hero span {
+      color: #00FFFF;
+      text-shadow: 0 0 10px #acc0c0, 0 0 20px #4e7575;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #00FFFF;
+      border: none;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #00cccc;
+      box-shadow: 0 0 15px #00FFFF;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #111;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border: 1px solid #00FFFF;
+      box-shadow: 0 0 15px rgba(0,255,255,0.5);
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .foto-perfil {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00FFFF;
+      box-shadow: 0 0 20px rgba(0,255,255,0.6);
+      margin: 20px auto;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<header>  
+  <h1>DESENVOLVEDOR <br> FRONT-END</h1>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Olá, eu sou <br><span>Valdean Campos Ribeiro</span></h2>
+  <p>Programador Front End | Estudante de Desenvolvimento de Sistemas </p>
+  <button class="btn">Ver Projetos</button>
+</section>
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <p>
+  Sou estudante do ensino médio no IEMA Sousândrade, onde curso o ensino técnico em Desenvolvimento de Sistemas. Tenho 16 anos e estou em constante evolução na área da tecnologia, com foco em desenvolvimento web. <br>
+  Sou por enquanto Desenvolvedor Front-End em formação, busco criar interfaces modernas, rápidas e intuitivas. Sempre em evolução, procuro transformar ideias em experiências digitais de alto impacto.
+  </p>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Projeto 1</h3>
+      <p>Sistema Ibutumy exemplo de projeto <a href="https://ibutumy.iema.ma.gov.br/login" target="_blank">Acesse aqui</a></p>
+    </div>
+    <div class="card">
+      <h3>Projeto 2</h3>
+      <p>Site de Vagas Gupy exemplo de projeto <a href="https://portal.gupy.io" target="_blank">Acesse aqui</a></p>
+    </div>
+    <div class="card">
+      <h3>Projeto 3</h3>
+      <p>Academia Gym <a href="https://valdean216.github.io/siteaacademiagym2/" target="_blank">Acesse aqui</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <h2>Contato</h2>
+
+  <img src="img/foto dean.jpg" alt="Foto de Dean" class="foto-perfil">
+
+  <p>📧 Email: Deanvaldean205@gmail.com</p>
+
+  <p>📞 Contato: <br>
+    <a href="https://wa.me/qr/NO5UMI7C7NIUG1" target="_blank">
+      Me Chame no WhatsApp
+    </a>
+  </p>
+
+  <a href="https://www.instagram.com/deanfrontend/" target="_blank">@DEANFRONTEND</a>
+</section>
+
+<footer>
+  <p>© 2026 DN Softwares - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
